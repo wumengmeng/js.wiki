@@ -1,7 +1,7 @@
 建议参考：
-https://juejin.im/post/59e85eebf265da430d571f89
-https://blog.chromium.org/2008/09/multi-process-architecture.html
-https://www.quora.com/Is-multithreading-concurrent-or-parallel
+1. https://juejin.im/post/59e85eebf265da430d571f89
+2. https://blog.chromium.org/2008/09/multi-process-architecture.html
+3. https://www.quora.com/Is-multithreading-concurrent-or-parallel
 # js是单线程的，浏览器不是单线程的
 因为JS运行在浏览器中，是**单线程**的，每个**window一个JS线程**。代码执行回阻塞其他的代码。
 
